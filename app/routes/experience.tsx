@@ -18,6 +18,18 @@ export default function Experience() {
       <VerticalTimelineElement
         className="vertical-timeline-element--work"
         {...workStyle}
+        date="NOV. 2026 - present"
+        icon={<StarIcon/>}
+      >
+        <h3 className="vertical-timeline-element-title">Web Designer & Developer</h3>
+        <h4 className="vertical-timeline-element-subtitle">The Big Picture Project</h4>
+        {/* <ul className="font-medium list-disc ml-10">
+          <li>dshfis</li>
+        </ul> */}
+      </VerticalTimelineElement>
+      <VerticalTimelineElement
+        className="vertical-timeline-element--work"
+        {...workStyle}
         date="NOV. 2025 - present"
         icon={<StarIcon/>}
       >
